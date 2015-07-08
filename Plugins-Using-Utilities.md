@@ -4,4 +4,4 @@
   </a>
 </div>
 
-There are currently ___no___ plugins using these utilities.
+There are currently ___no___ plugins using `fly-util`.
